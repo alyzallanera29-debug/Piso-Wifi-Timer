@@ -1,0 +1,714 @@
+{
+  "format": "lcir.chip",
+  "formatVersion": 8,
+  "id": "logic-piso-outputs",
+  "name": "Piso-WiFi Timer Outputs",
+  "version": 103,
+  "pins": [
+    {
+      "id": "pin-in_E_COIN",
+      "name": "E_COIN",
+      "dir": "in",
+      "width": 1,
+      "role": "data",
+      "order": 0,
+      "boundComponent": "in_E_COIN"
+    },
+    {
+      "id": "pin-in_R",
+      "name": "R",
+      "dir": "in",
+      "width": 1,
+      "role": "data",
+      "order": 1,
+      "boundComponent": "in_R"
+    },
+    {
+      "id": "pin-in_R_N",
+      "name": "R_N",
+      "dir": "in",
+      "width": 1,
+      "role": "data",
+      "order": 2,
+      "boundComponent": "in_R_N"
+    },
+    {
+      "id": "pin-in_ZERO_N",
+      "name": "ZERO_N",
+      "dir": "in",
+      "width": 1,
+      "role": "data",
+      "order": 3,
+      "boundComponent": "in_ZERO_N"
+    },
+    {
+      "id": "pin-in_NINE_N",
+      "name": "NINE_N",
+      "dir": "in",
+      "width": 1,
+      "role": "data",
+      "order": 4,
+      "boundComponent": "in_NINE_N"
+    },
+    {
+      "id": "pin-out_UP",
+      "name": "UP",
+      "dir": "out",
+      "width": 1,
+      "role": "data",
+      "order": 0,
+      "boundComponent": "out_UP"
+    },
+    {
+      "id": "pin-out_DN",
+      "name": "DN",
+      "dir": "out",
+      "width": 1,
+      "role": "data",
+      "order": 1,
+      "boundComponent": "out_DN"
+    },
+    {
+      "id": "pin-out_LOAD",
+      "name": "LOAD",
+      "dir": "out",
+      "width": 1,
+      "role": "data",
+      "order": 2,
+      "boundComponent": "out_LOAD"
+    },
+    {
+      "id": "pin-out_CLEAR",
+      "name": "CLEAR",
+      "dir": "out",
+      "width": 1,
+      "role": "data",
+      "order": 3,
+      "boundComponent": "out_CLEAR"
+    },
+    {
+      "id": "pin-out_ONLINE_N",
+      "name": "ONLINE_N",
+      "dir": "out",
+      "width": 1,
+      "role": "data",
+      "order": 4,
+      "boundComponent": "out_ONLINE_N"
+    }
+  ],
+  "components": [
+    {
+      "id": "vcc",
+      "kind": "vcc",
+      "pos": {
+        "x": -32,
+        "y": -16
+      }
+    },
+    {
+      "id": "gnd",
+      "kind": "gnd",
+      "pos": {
+        "x": 72,
+        "y": -8
+      }
+    },
+    {
+      "id": "in_E_COIN",
+      "kind": "inport",
+      "pos": {
+        "x": -72,
+        "y": 120
+      },
+      "label": "E_COIN"
+    },
+    {
+      "id": "in_R",
+      "kind": "inport",
+      "pos": {
+        "x": -72,
+        "y": 168
+      },
+      "label": "R"
+    },
+    {
+      "id": "in_R_N",
+      "kind": "inport",
+      "pos": {
+        "x": -72,
+        "y": 216
+      },
+      "label": "R_N"
+    },
+    {
+      "id": "in_ZERO_N",
+      "kind": "inport",
+      "pos": {
+        "x": -72,
+        "y": 264
+      },
+      "label": "ZERO_N"
+    },
+    {
+      "id": "in_NINE_N",
+      "kind": "inport",
+      "pos": {
+        "x": -72,
+        "y": 312
+      },
+      "label": "NINE_N"
+    },
+    {
+      "id": "out_UP",
+      "kind": "outport",
+      "pos": {
+        "x": 688,
+        "y": 104
+      },
+      "label": "UP"
+    },
+    {
+      "id": "out_DN",
+      "kind": "outport",
+      "pos": {
+        "x": 688,
+        "y": 152
+      },
+      "label": "DN"
+    },
+    {
+      "id": "out_LOAD",
+      "kind": "outport",
+      "pos": {
+        "x": 688,
+        "y": 200
+      },
+      "label": "LOAD"
+    },
+    {
+      "id": "out_CLEAR",
+      "kind": "outport",
+      "pos": {
+        "x": 688,
+        "y": 248
+      },
+      "label": "CLEAR"
+    },
+    {
+      "id": "out_ONLINE_N",
+      "kind": "outport",
+      "pos": {
+        "x": 688,
+        "y": 296
+      },
+      "label": "ONLINE_N"
+    },
+    {
+      "id": "74LS081",
+      "kind": "chip",
+      "defId": "74LS08",
+      "pos": {
+        "x": 320,
+        "y": 152
+      }
+    },
+    {
+      "id": "netlabel280",
+      "kind": "netlabel",
+      "pos": {
+        "x": 32,
+        "y": 120
+      },
+      "label": "E_COIN"
+    },
+    {
+      "id": "netlabel281",
+      "kind": "netlabel",
+      "pos": {
+        "x": 0,
+        "y": 168
+      },
+      "label": "R"
+    },
+    {
+      "id": "netlabel282",
+      "kind": "netlabel",
+      "pos": {
+        "x": 448,
+        "y": 160
+      },
+      "label": "VCC"
+    },
+    {
+      "id": "netlabel283",
+      "kind": "netlabel",
+      "pos": {
+        "x": 240,
+        "y": 256
+      },
+      "rot": 180,
+      "label": "GND"
+    },
+    {
+      "id": "netlabel284",
+      "kind": "netlabel",
+      "pos": {
+        "x": 216,
+        "y": 160
+      },
+      "rot": 180,
+      "label": "E_COIN"
+    },
+    {
+      "id": "netlabel285",
+      "kind": "netlabel",
+      "pos": {
+        "x": 240,
+        "y": 176
+      },
+      "rot": 180,
+      "label": "R_N"
+    },
+    {
+      "id": "netlabel286",
+      "kind": "netlabel",
+      "pos": {
+        "x": 248,
+        "y": 192
+      },
+      "rot": 180,
+      "label": "U1"
+    },
+    {
+      "id": "netlabel287",
+      "kind": "netlabel",
+      "pos": {
+        "x": 8,
+        "y": 216
+      },
+      "label": "R_N"
+    },
+    {
+      "id": "netlabel288",
+      "kind": "netlabel",
+      "pos": {
+        "x": -80,
+        "y": 32
+      },
+      "rot": 180,
+      "label": "VCC"
+    },
+    {
+      "id": "netlabel289",
+      "kind": "netlabel",
+      "pos": {
+        "x": 32,
+        "y": -48
+      },
+      "rot": 180,
+      "label": "GND"
+    },
+    {
+      "id": "netlabel290",
+      "kind": "netlabel",
+      "pos": {
+        "x": 248,
+        "y": 208
+      },
+      "rot": 180,
+      "label": "U1"
+    },
+    {
+      "id": "netlabel291",
+      "kind": "netlabel",
+      "pos": {
+        "x": 40,
+        "y": 312
+      },
+      "label": "NINE_N"
+    },
+    {
+      "id": "netlabel292",
+      "kind": "netlabel",
+      "pos": {
+        "x": 216,
+        "y": 224
+      },
+      "rot": 180,
+      "label": "NINE_N"
+    },
+    {
+      "id": "netlabel293",
+      "kind": "netlabel",
+      "pos": {
+        "x": 248,
+        "y": 240
+      },
+      "rot": 180,
+      "label": "UP"
+    },
+    {
+      "id": "netlabel294",
+      "kind": "netlabel",
+      "pos": {
+        "x": 32,
+        "y": 264
+      },
+      "label": "ZERO_N"
+    },
+    {
+      "id": "netlabel295",
+      "kind": "netlabel",
+      "pos": {
+        "x": 448,
+        "y": 240
+      },
+      "label": "R"
+    },
+    {
+      "id": "netlabel296",
+      "kind": "netlabel",
+      "pos": {
+        "x": 448,
+        "y": 224
+      },
+      "label": "ZERO_N"
+    },
+    {
+      "id": "netlabel297",
+      "kind": "netlabel",
+      "pos": {
+        "x": 448,
+        "y": 256
+      },
+      "label": "DN"
+    },
+    {
+      "id": "netlabel300",
+      "kind": "netlabel",
+      "pos": {
+        "x": 624,
+        "y": 104
+      },
+      "rot": 180,
+      "label": "UP"
+    },
+    {
+      "id": "netlabel301",
+      "kind": "netlabel",
+      "pos": {
+        "x": 624,
+        "y": 152
+      },
+      "rot": 180,
+      "label": "DN"
+    },
+    {
+      "id": "netlabel4",
+      "kind": "netlabel",
+      "pos": {
+        "x": 592,
+        "y": 296
+      },
+      "rot": 180,
+      "label": "R_N"
+    }
+  ],
+  "wires": [
+    {
+      "id": "w488",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel280",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "in_E_COIN",
+        "pin": "y"
+      },
+      "points": []
+    },
+    {
+      "id": "w489",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel281",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "in_R",
+        "pin": "y"
+      },
+      "points": []
+    },
+    {
+      "id": "w490",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel282",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "VCC"
+      },
+      "points": []
+    },
+    {
+      "id": "w491",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel283",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "GND"
+      },
+      "points": []
+    },
+    {
+      "id": "w492",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel284",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "1A"
+      },
+      "points": []
+    },
+    {
+      "id": "w493",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel285",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "1B"
+      },
+      "points": []
+    },
+    {
+      "id": "w494",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel286",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "1Y"
+      },
+      "points": []
+    },
+    {
+      "id": "w495",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel287",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "in_R_N",
+        "pin": "y"
+      },
+      "points": []
+    },
+    {
+      "id": "w496",
+      "a": {
+        "kind": "pin",
+        "component": "vcc",
+        "pin": "p"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "netlabel288",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w497",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel289",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "gnd",
+        "pin": "p"
+      },
+      "points": []
+    },
+    {
+      "id": "w498",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel290",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "2A"
+      },
+      "points": []
+    },
+    {
+      "id": "w499",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel291",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "in_NINE_N",
+        "pin": "y"
+      },
+      "points": []
+    },
+    {
+      "id": "w500",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel292",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "2B"
+      },
+      "points": []
+    },
+    {
+      "id": "w501",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel293",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "2Y"
+      },
+      "points": []
+    },
+    {
+      "id": "w502",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel294",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "in_ZERO_N",
+        "pin": "y"
+      },
+      "points": []
+    },
+    {
+      "id": "w503",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel295",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "3A"
+      },
+      "points": []
+    },
+    {
+      "id": "w504",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel296",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "3B"
+      },
+      "points": []
+    },
+    {
+      "id": "w505",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel297",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "74LS081",
+        "pin": "3Y"
+      },
+      "points": []
+    },
+    {
+      "id": "w508",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel300",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "out_UP",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w509",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel301",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "out_DN",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w69",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel4",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "out_ONLINE_N",
+        "pin": "a"
+      },
+      "points": []
+    }
+  ],
+  "junctions": []
+}
